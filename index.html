@@ -4,9 +4,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Junsung Kim (김준성)</title>
-<!-- IP-MoE section commented out: page description metadata
-<meta content="Junsung Kim is a graduate researcher at GIST working on vision–language models and interaction-conditioned mixture-of-experts. Open to research scientist, research engineer, and PhD positions in Korea or abroad; M.S. expected February 2027." name="description"/>
--->
+<meta content="Junsung Kim is a graduate researcher at GIST working on vision–language models and hyperspectral imaging. Open to research scientist, research engineer, and PhD positions in Korea or abroad; M.S. expected February 2027." name="description"/>
 <meta content="Junsung Kim" name="author"/>
 <link href="https://clementkim.github.io/" rel="canonical"/>
 <meta content="profile" property="og:type"/>
@@ -24,7 +22,7 @@
     "email": "mailto:wnstjd123@gm.gist.ac.kr",
     "affiliation": { "@type": "CollegeOrUniversity", "name": "Gwangju Institute of Science and Technology (GIST)" },
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "Ajou University" },
-    "knowsAbout": ["Vision–language models", "Visual reasoning", "Mixture-of-experts", "Multimodal learning", "Distributed training", "Hyperspectral imaging"],
+    "knowsAbout": ["Vision–language models", "Visual reasoning", "Mixture of experts", "Multimodal learning", "Distributed training", "Hyperspectral imaging"],
     "sameAs": ["https://scholar.google.com/citations?user=7hg7QDEAAAAJ", "https://github.com/ClementKim", "https://www.linkedin.com/in/ClementKim"]
   }
 </script>
@@ -78,7 +76,7 @@
   /* Publications (Academic ul-papers) */
   .ul-papers { list-style: none; padding: 0; margin: 0; }
   .ul-papers li { display: flex; gap: 16px; padding-top: 26px; }
-  .ul-papers .img { flex: 0 0 200px; }
+  .ul-papers .img { flex: 0 0 240px; }
   .ul-papers .img img { width: 100%; height: auto; border: 1px solid var(--rule); }
   .ul-papers p { margin: 0; }
   .ul-papers .title, .ul-papers .venue { font-weight: 700; }
@@ -106,7 +104,7 @@
       <nav aria-label="Sections">
         <a href="#about">Home</a>
         <a href="#news">News</a>
-        <a href="#experience">Experiences</a>
+        <a href="#research">Research</a>
         <a href="#papers">Publications</a>
         <a href="#projects">Projects</a>
         <a href="#awards">Awards &amp; Activities</a>
@@ -133,16 +131,12 @@
           <div class="bio">
             <p>I'm a graduate researcher in the INFONET Lab at GIST, advised by Prof. Heung-No Lee, and will complete my
               M.S. in Electrical Engineering and Computer Science in February 2027. My research is on
-              <b>vision–language learning and visual reasoning</b>.
-              <!-- IP-MoE section commented out: About-section research description
-              centered on <b>interaction-conditioned mixture-of-experts</b>: using image–text interactions to weight experts
-              inside a model, then checking whether the routing actually learns what it was designed to.
-              --> I have also worked on <b>hyperspectral imaging</b> for face anti-spoofing and identification.</p>
-            <p>My work spans both the research and the engineering behind it, from forming a hypothesis and designing the
-              ablations that test it to building the data pipelines and distributed training needed to run them. Before GIST,
-              I completed a double major in Software and Computer Science and in Political Science and Diplomacy at Ajou University.</p>
-            <p class="open"><b>Open to research scientist, research engineer &amp; PhD positions</b> in multimodal and
-              vision–language AI, in Korea or abroad. M.S. expected February 2027 · Military service completed.</p>
+              <b>vision–language models</b>. For my thesis, I built a model that weights experts with a token–patch
+              interaction map and tested each part of it with ablations over several seeds. I have also worked on
+              <b>hyperspectral imaging</b> for face anti-spoofing and identification.</p>
+            <p>Before GIST, I studied Political Science and Diplomacy at Ajou University, with a double major in
+              Software and Computer Science.</p>
+            <p class="open"><b> M.S. expected February 2027 · Military service completed.</b></p>
           </div>
           <div class="two-col">
             <div>
@@ -157,7 +151,7 @@
               <ul class="plain">
                 <li><p class="course">M.S. in Electrical Engineering and Computer Science, 2025 ~ Feb 2027 (expected)</p>
                   <p class="institution">GIST, Gwangju · Korean Government Scholarship</p></li>
-                <li><p class="course">B.S. in Software and Computer Science &amp; B.A. in Political Science and Diplomacy (double major), 2019 ~ 2025</p>
+                <li><p class="course">B.A. in Political Science and Diplomacy &amp; B.S. in Software and Computer Science (double major), <br>2019 ~ 2025</p>
                   <p class="institution">Ajou University, Suwon</p></li>
               </ul>
             </div>
@@ -170,23 +164,40 @@
       <div class="container">
         <h3>Recent News 🎉</h3>
         <ul class="news">
-          <!-- IP-MoE section commented out: IP-MoE news item
-          <li>[2026] Submitted two papers to <b>ICLR 2027</b>, including my first-author work on IP-MoE.</li>
-          -->
-          <li>[2026] 🎉 Our paper on retrieval-augmented interpretation of Korean Minhwa folk art was accepted to the <b>ORACLE Workshop at EMNLP 2026</b>!</li>
+          <li>[Sep 2026] 🎉 Our paper on retrieval-augmented interpretation of Korean Minhwa folk art was accepted to the <b>ORACLE Workshop at EMNLP 2026</b>!</li>
           <li>[Feb 2026] <b>Three papers</b> at the <b>KICS Winter Conference 2026</b>, including my first-author paper on hyperspectral face anti-spoofing with a CNN-MoE.</li>
           <li>[Apr 2025] 🏆 <b>2nd place</b> at the AI Agent &amp; Blockchain Innovation Challenge (The Academic Frontier 2025).</li>
-          <li>[2025] 🎓 Started my M.S. at GIST with a <b>Korean Government Scholarship</b>.</li>
+          <li>[Mar 2025] 🎓 Started my M.S. at GIST with a <b>Korean Government Scholarship</b>.</li>
         </ul>
       </div>
     </section>
 
-    <section id="experience" class="home-section">
+    <section id="research" class="home-section">
       <div class="container">
-        <h1>Research Experiences</h1>
-        <ul class="list">
-          <li><b>Graduate Researcher</b>, INFONET Lab, GIST <span class="when">(2025 – present)</span><br>
-            Advisor: Prof. Heung-No Lee · Vision–language models, mixture-of-experts, hyperspectral imaging, LLM reasoning benchmarks</li>
+        <h1>Research</h1>
+        <p><b>Graduate Researcher</b>, INFONET Lab, GIST <span class="when">(Mar 2025 – present)</span> · Advisor: Prof. Heung-No Lee</p>
+        <ul class="ul-papers">
+          <li id="thesis">
+            <div class="img"><a href="thesis-overview.jpg"><img src="thesis-overview.jpg" alt="IP-MoE overview: one token–patch interaction map drives the adapter, router, and three experts"></a></div>
+            <div class="description">
+            <p class="title">A Study of Spatial Token–Patch Interactions and Soft Dense Expert Weighting in Vision–Language Models</p>
+            <p class="venue">M.S. thesis, GIST (Feb 2027)</p>
+            <p class="note">Proposes IP-MoE (Interaction-Patchified Mixture of Experts). One interaction map between question tokens
+              and 576 image patches drives an adapter, a router, and three experts (self, cross, hybrid). Llama-3.2-3B and
+              Qwen2.5-VL-3B were fine-tuned with LoRA on 736k LLaVA-NeXT samples.</p>
+            <p class="note">Ablations on the Qwen version (average of 11 benchmarks, mean ± SD over three seeds):</p>
+            <table class="res">
+              <tr><td>Full model</td><td>63.82 ± 0.45</td></tr>
+              <tr><td>No MoE</td><td>64.03 ± 0.08</td></tr>
+              <tr><td>Additive map + MoE</td><td>64.12 ± 0.33</td></tr>
+              <tr><td>Additive map, no MoE</td><td>64.34 ± 0.06</td></tr>
+              <tr><td>Image only, no map</td><td>63.87 ± 0.30</td></tr>
+            </table>
+            <p class="note">All five averages are within 0.6 points of each other, and the simplest variant matched the full model.
+              The full model scored above the original Qwen2.5-VL-3B on CV-Bench 2D/3D and POPE, but the image-only variant
+              scored about the same, so that gain comes from the fine-tuning setup rather than the map.</p>
+            <p class="note"><span class="mp">My part</span> Method design, implementation, training pipeline, experiments, and writing.</p>
+          </div></li>
         </ul>
       </div>
     </section>
@@ -194,23 +205,16 @@
     <section id="papers" class="home-section">
       <div class="container">
         <h1>Publications</h1>
-        <p><span class="mp">My part</span> summarizes my own contribution. To add a thumbnail, put an image next to
-          index.html and add <code>&lt;div class="img"&gt;&lt;img src="fig.png" alt=""&gt;&lt;/div&gt;</code> as the first child of a paper's <code>&lt;li&gt;</code>.</p>
+        <!-- <p><span class="mp">My part</span> summarizes my own contribution. To add a thumbnail, put an image next to
+          index.html and add <code>&lt;div class="img"&gt;&lt;img src="fig.png" alt=""&gt;&lt;/div&gt;</code> as the first child of a paper's <code>&lt;li&gt;</code>.</p> -->
 
         <p class="subhead">Under review</p>
         <ul class="ul-papers">
-          <!-- IP-MoE section commented out: publication entry
-          <li id="pub-ipmoe"><div class="description">
-            <p class="title">IP-MoE: Studying spatial token–patch interactions and dense expert weighting</p>
-            <p class="authors"><b>Junsung Kim</b>, Youngin Choi, Minjun Song, Sumin Kim, Surin Lee, Heung-No Lee</p>
-            <p class="venue">ICLR 2027 (under review)</p>
-          </div></li>
-          -->
           <li id="pub-evidence"><div class="description">
             <p class="title">Beyond Answer Preservation: Scientific Evidence Minimization for Private LLM Reasoning</p>
             <p class="authors">Surin Lee, <b>Junsung Kim</b>, Minjun Song, Sumin Kim, Heung-No Lee</p>
             <p class="venue">ICLR 2027 (under review)</p>
-            <p class="note"><span class="mp">My part</span> Dataset construction for the benchmark (160 workflows and 800 tasks across four domains), feedback on the method, and review of the manuscript's reasoning.</p>
+            <p class="note"><span class="mp">My part</span> Benchmark construction (160 workflows and 800 tasks across four domains), baseline experiments and evaluation, and review of the manuscript.</p>
           </div></li>
         </ul>
 
@@ -263,18 +267,28 @@
             <p class="title">InteractSeg: Bilinear Interaction Learning for Material Segmentation</p>
             <p class="authors"><b>Junsung Kim</b>, Yongtae Lee, Jaeik Choi</p>
             <p class="venue">Final project, Computer Vision · GIST, 2026</p>
-            <p class="note">Per-pixel material segmentation on MINC and OpenSurfaces with a ViT-S + ResNet-34 dual encoder and
-              mixture-of-experts modules, benchmarked against nine baselines (U-Net through SegFormer) with deterministic,
+            <p class="note">Per-pixel material segmentation on MINC and OpenSurfaces with a ViT-S + ResNet-34 dual encoder fused by
+              a mixture of experts, benchmarked against nine baselines (U-Net through SegFormer) with deterministic,
               three-seed training.</p>
             <p class="note"><span class="mp">My part</span> Model design, training and evaluation code, baseline and main experiments, report and presentation.</p>
             <p>[ <a href="https://github.com/ClementKim/InteractSeg">code</a> ]</p>
           </div></li>
-          <li><div class="description">
-            <p class="title">Compressive-Sensing Spectrometer</p>
-            <p class="note">Reconstructs spectra from 36 filter measurements with L1-regularized non-negative least squares,
-              designs wideband infrared cut-off filters with the transfer-matrix method, and compares experimental and
-              theoretical transmission, reflection, and absorption.</p>
+          <li>
+            <div class="img"><a href="spectrometer.png"><img src="spectrometer.png" alt="Recovered spectral cube and the reconstructed spectrum at one pixel"></a></div>
+            <div class="description">
+            <p class="title">Compressive Sensing Spectrometer</p>
+            <p class="venue">GIST, Mar 2025</p>
+            <p class="note">Python implementation of a published compressive sensing spectrometer. Recovers spectra from camera
+              images of a 36-filter array with L1-regularized non-negative least squares, checked against the paper and the
+              existing MATLAB code. Also designs wideband infrared cut-off filters with the transfer-matrix method.</p>
             <p>[ <a href="https://github.com/ClementKim/spectrometer">code</a> ]</p>
+          </div></li>
+          <li><div class="description">
+            <p class="title">Raspberry Pi Plant-Care System</p>
+            <p class="venue">Team project · Ajou University, Spring 2024</p>
+            <p class="note">A plant-care system of four networked Raspberry Pis written in C. I led the team and ran weekly code reviews.</p>
+            <p class="note"><span class="mp">My part</span> The humidity device, which sends DHT11 readings to the main device as JSON and sounds a buzzer when the water level is low.</p>
+            <p>[ <a href="https://github.com/ClementKim/RainyDay">code</a> ]</p>
           </div></li>
         </ul>
       </div>
@@ -291,8 +305,8 @@
         </ul>
         <h3>Service &amp; Leadership</h3>
         <ul class="list">
-          <li>[Mar 2025 – present] <b>Knowledge-sharing volunteer</b>, GIST PIUM — science education and mentoring for school students</li>
-          <li>[Sep 2024] <b>Organizer and speaker</b>, AI Nights, Ajou University — talk on K-means and DBSCAN</li>
+          <li>[Mar 2025 – present] <b>Knowledge-sharing volunteer</b>, GIST PIUM — science education and mentoring for high school students; currently teaching Python and AI</li>
+          <li>[Sep 2024] <b>Organizer and speaker</b>, AI NIGHT, Ajou University — talk on K-means and DBSCAN</li>
           <li>[Jul – Sep 2024] <b>Team leader</b>, Daesin-Learning ML/DL study group, Ajou University</li>
           <li>[Feb 2021 – Nov 2022] <b>Military service (completed)</b>, National Election Commission — administrative assistant</li>
         </ul>
@@ -301,12 +315,12 @@
           <li><b>Modeling:</b> Python, PyTorch, Hugging Face Transformers, PEFT (LoRA), timm, torchvision, segmentation_models_pytorch</li>
           <li><b>Training at scale:</b> Multi-GPU A100 training with torchrun, DeepSpeed, FSDP; BF16; deterministic seeded pipelines</li>
           <li><b>Data &amp; analysis:</b> OpenCV, NumPy, SciPy, Matplotlib; dataset construction and preprocessing</li>
-          <li><b>Environment:</b> Linux, Docker, Conda, Git, shell · <b>Languages:</b> Korean (native), English</li>
+          <li><b>Environment:</b> Linux, Docker, Conda, Git, shell · <b>Languages:</b> Korean (native), English (fluent)</li>
         </ul>
       </div>
     </section>
   </main>
 
-  <footer>© 2026 Junsung Kim · Last updated November 2026</footer>
+  <footer>© 2026 Junsung Kim · Last updated December 2026</footer>
 </body>
 </html>
