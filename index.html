@@ -279,7 +279,7 @@
         <h1>Projects</h1>
         <ul class="entries">
           <li>
-            <div class="img"><a href="images/interactseg-results.png"><img src="images/interactseg-thumb.png" alt="Input image, ground truth, and InteractSeg prediction for three test images"></a></div>
+            <div class="img"><a href="images/interactseg-thumb.png"><img src="images/interactseg-thumb.png" alt="InteractSeg architecture: ViT and ResNet encoders, an interaction matrix, a dense mixture of experts, and a transformer decoder"></a></div>
             <div>
               <p class="title">InteractSeg: Bilinear Interaction Learning for Material Segmentation</p>
               <p class="meta">Final project, Computer Vision course, GIST · Spring 2026</p>
@@ -287,6 +287,13 @@
                 a mixture of experts, compared against nine baselines (U-Net through SegFormer) over three seeds.
                 Team of three with Yongtae Lee and Jaeik Choi; I did the model design, training and evaluation code,
                 baseline and main experiments, and the report and presentation.</p>
+              <table class="res">
+                <tr><th>Model (test set)</th><th>mIoU ↑</th><th>Pixel acc. ↑</th></tr>
+                <tr><td>U-Net</td><td>20.2%</td><td>72.9%</td></tr>
+                <tr><td>SegFormer</td><td>22.5%</td><td>73.1%</td></tr>
+                <tr><td>FPN (best of nine baselines)</td><td>23.1%</td><td>73.7%</td></tr>
+                <tr><td>InteractSeg</td><td>37.4%</td><td>79.5%</td></tr>
+              </table>
               <p class="links"><a href="images/interactseg-results.png">results</a> / <a href="https://github.com/ClementKim/InteractSeg">code</a></p>
             </div>
           </li>
@@ -302,12 +309,12 @@
             </div>
           </li>
           <li>
-            <div class="img"><a href="images/raspberrypi-system.png"><img src="images/raspberrypi-system.png" alt="Four Raspberry Pis: a main device connected to three sensor devices over TCP with JSON messages"></a></div>
+            <div class="img"><a href="images/raspberrypi-system.png"><img src="images/raspberrypi-system.png" alt="Four Raspberry Pis, a main device and three sensor devices, connected through a router, with their sensors and actuators"></a></div>
             <div>
               <p class="title">Raspberry Pi Plant-Care System</p>
               <p class="meta">Team project, Ajou University · Spring 2024</p>
               <p class="note">A plant-care system of four networked Raspberry Pis written in C. I led the team, ran weekly code
-                reviews, and wrote the humidity device, which sends DHT11 readings to the main device as JSON and sounds a
+                reviews, and wrote Device 2, which sends DHT11 humidity readings to the main device as JSON and sounds a
                 buzzer when the water level is low.</p>
               <p class="links"><a href="https://github.com/ClementKim/RainyDay">code</a></p>
             </div>
